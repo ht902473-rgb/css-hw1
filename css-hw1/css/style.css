@@ -1,0 +1,59 @@
+/* Step 3: body - font family and font size */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #222222;
+  margin: 0;
+}
+
+/* Step 4: header - background color */
+header {
+  background-color: #dbe9f7;
+  padding: 10px 20px;
+}
+
+/* Step 5: nav - background color */
+nav {
+  background-color: #0b2545;
+  padding: 10px 20px;
+}
+
+nav a {
+  color: #ffffff;
+}
+
+/* Step 6: main - background color and font size */
+main {
+  background-color: #f5f5f5;
+  font-size: 18px;
+  padding: 20px;
+}
+
+/* Step 7: footer - background color */
+footer {
+  background-color: #0b2545;
+  color: #ffffff;
+  padding: 10px 20px;
+}
+
+footer a {
+  color: #ffffff;
+}
+
+/* Step 8: li - display and width */
+li {
+  display: inline-block;
+  width: 200px;
+}
+
+/* Step 9: h1 - text alignment, font family and color */
+h1 {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #0b2545;
+}
+
+/* Step 10: p - line height */
+p {
+  line-height: 1.6;
+}
